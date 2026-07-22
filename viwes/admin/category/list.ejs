@@ -1,0 +1,121 @@
+<%- include("../../partials/navbar") %>
+<%- include("../../partials/admin-sidebar") %>
+
+<div
+class="container"
+style="
+margin-left:260px;
+padding-top:20px;">
+
+<h2>Category List</h2>
+
+<a
+href="/admin/category/add"
+class="btn btn-primary mb-3">
+
+Add Category
+
+</a>
+
+<% if(categories.length === 0){ %>
+
+<div class="alert alert-warning">
+
+No Categories Found
+
+</div>
+
+<% } %>
+
+<table
+class="table table-bordered table-striped">
+
+<thead>
+
+<tr>
+<th>Name</th>
+<th>Image</th>
+<th>Status</th>
+<th>Actions</th>
+</tr>
+
+</thead>
+
+<tbody>
+
+<% categories.forEach(category=>{ %>
+
+<tr>
+
+<td>
+<%= category.name %>
+</td>
+
+<td>
+
+<% if(category.image){ %>
+
+<img
+src="/uploads/<%= category.image %>"
+width="80"
+height="80">
+
+<% } else { %>
+
+No Image
+
+<% } %>
+
+</td>
+
+<td>
+
+<span
+class="badge <%= category.status ? 'bg-success' : 'bg-danger' %>">
+
+<%= category.status ? 'Active' : 'Inactive' %>
+
+</span>
+
+</td>
+
+<td>
+
+<a
+href="/admin/category/view/<%= category._id %>"
+class="btn btn-info btn-sm">
+
+View
+
+</a>
+
+<a
+href="/admin/category/edit/<%= category._id %>"
+class="btn btn-warning btn-sm">
+
+Edit
+
+</a>
+
+<a
+href="/admin/category/delete/<%= category._id %>"
+class="btn btn-danger btn-sm"
+onclick="return confirm('Delete Category?')">
+
+Delete
+
+</a>
+
+</td>
+
+</tr>
+
+<% }) %>
+
+</tbody>
+
+</table>
+
+</div>
+
+<%- include("../../partials/footer") %>

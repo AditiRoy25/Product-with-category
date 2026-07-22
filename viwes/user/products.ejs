@@ -1,0 +1,89 @@
+<%- include("../partials/navbar") %>
+<%- include("../partials/user-sidebar") %>
+
+<div
+class="container"
+style="
+margin-left:270px;
+padding-top:20px;">
+
+<h2>
+
+Products
+
+</h2>
+
+<div class="row">
+
+<% products.forEach(product=>{ %>
+
+<div class="col-md-4">
+
+<div class="card mb-3 shadow">
+
+<img
+src="/uploads/<%= product.image %>"
+height="200"
+class="card-img-top">
+
+<div class="card-body">
+
+<h5>
+
+<%= product.name %>
+
+</h5>
+
+<p>
+
+₹ <%= product.price %>
+
+</p>
+
+<p>
+
+Stock:
+<%= product.quantity %>
+
+</p>
+
+
+<div class="d-flex gap-2">
+
+<form
+action="/cart/add/<%= product._id %>"
+method="POST">
+
+<button
+type="submit"
+class="btn btn-success">
+
+Add To Cart
+
+</button>
+
+</form>
+
+<a
+href="/user/product/<%= product._id %>"
+class="btn btn-primary">
+
+View
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<% }) %>
+
+</div>
+
+</div>
+
+<%- include("../partials/footer") %>

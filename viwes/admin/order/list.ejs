@@ -1,0 +1,140 @@
+<%- include("../../partials/navbar") %>
+<%- include("../../partials/admin-sidebar") %>
+
+<div
+class="container"
+style="
+margin-left:270px;
+padding-top:20px;">
+
+<h2>
+
+All Customer Orders
+
+</h2>
+
+<% if(orders.length === 0){ %>
+
+<div class="alert alert-warning">
+
+No Orders Found
+
+</div>
+
+<% } else { %>
+
+<% orders.forEach(order=>{ %>
+
+<div class="card mb-4 shadow">
+
+<div class="card-header bg-dark text-white">
+
+<h5>
+
+Order ID:
+<%= order._id %>
+
+</h5>
+
+</div>
+
+<div class="card-body">
+
+<p>
+
+<b>Customer:</b>
+
+<%= order.userId?.name %>
+
+</p>
+
+<p>
+
+<b>Email:</b>
+
+<%= order.userId?.email %>
+
+</p>
+
+<p>
+
+<b>Status:</b>
+
+<%= order.status %>
+
+</p>
+
+<p>
+
+<b>Total Amount:</b>
+
+₹ <%= order.totalAmount %>
+
+</p>
+
+<h5>
+
+Purchased Products
+
+</h5>
+
+<table
+class="table table-bordered">
+
+<tr>
+
+<th>Product</th>
+
+<th>Price</th>
+
+<th>Quantity</th>
+
+<th>Subtotal</th>
+
+</tr>
+
+<% order.products.forEach(product=>{ %>
+
+<tr>
+
+<td>
+
+<%= product.productName %>
+
+</td>
+
+<td>
+
+₹ <%= product.price %>
+
+</td>
+
+<td>
+
+<%= product.quantity %>
+
+</td>
+
+<td>
+
+₹ <%= product.price * product.quantity %>
+
+</td>
+
+</tr>
+
+<% }) %>
+
+</table>
+
+</div>
+
+</div>
+
+<% }) %>
+
+<% } %>
+
+</div>
+
+<%- include("../../partials/footer") %>

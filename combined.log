@@ -1,0 +1,1000 @@
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T15:07:58.252Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T15:07:59.288Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T15:13:05.387Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T15:13:06.285Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T15:13:13.009Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T15:13:13.713Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T15:13:42.667Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T15:13:43.342Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T15:13:51.488Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T15:13:52.199Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T15:14:14.167Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T15:14:15.236Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T15:14:24.603Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T15:14:25.945Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T15:14:36.033Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T15:14:36.744Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T15:14:58.228Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T15:14:58.862Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T15:15:17.619Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T15:15:19.406Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T15:17:28.470Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T15:17:29.209Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T15:17:46.781Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T15:17:47.455Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T15:17:54.007Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T15:17:54.700Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T15:18:45.728Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T15:18:46.607Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T15:19:19.262Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T15:19:20.103Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T15:21:54.479Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T15:21:56.083Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T15:22:17.988Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T15:22:19.554Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T15:22:29.523Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T15:22:32.265Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T15:23:16.580Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T15:23:17.209Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:22:44.541Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:22:45.419Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:22:59.887Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:23:07.998Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:23:08.862Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:24:13.036Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:24:13.762Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:25:55.987Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:25:57.214Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:26:18.942Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:26:19.747Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:26:48.637Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:26:49.540Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:27:02.977Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:27:03.750Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:27:19.442Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:27:20.133Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:27:58.263Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:27:59.022Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:28:13.679Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:28:14.349Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:30:08.021Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:30:08.769Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:30:55.067Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:30:55.883Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:31:21.259Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:31:21.960Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:31:27.791Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:31:28.555Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:31:46.872Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:31:47.647Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:31:57.459Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:32:02.117Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:32:02.840Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:32:58.197Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:32:58.899Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:33:19.957Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:33:20.842Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:33:30.710Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:33:31.461Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:33:47.700Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:33:48.378Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:33:53.615Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:33:54.284Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:34:00.957Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:34:01.667Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:34:24.023Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:34:24.757Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:34:36.968Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:34:50.087Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:34:50.789Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:35:00.501Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:35:01.193Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:39:03.433Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:39:04.213Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:39:29.741Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:39:30.387Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:41:29.945Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:41:30.546Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:41:52.423Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:41:52.989Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:43:56.316Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:44:04.453Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:44:05.252Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:44:12.171Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:44:12.739Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:44:18.382Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:44:19.043Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:44:30.711Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:44:31.905Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:45:28.257Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:45:28.874Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:46:03.155Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:46:03.787Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:46:31.937Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:46:32.707Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:46:59.110Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:46:59.741Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:47:31.368Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:47:32.056Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:47:40.848Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:47:41.481Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:51:37.238Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:51:38.061Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:55:35.988Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:55:36.715Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:56:28.958Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:56:29.605Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:56:36.174Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:56:36.816Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:56:41.262Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:56:41.909Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:56:51.389Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:56:51.991Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T16:59:36.400Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T16:59:37.230Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:02:45.208Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T17:02:46.004Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:03:21.793Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T17:03:22.410Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:03:28.941Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T17:03:29.793Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:04:14.440Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T17:04:15.088Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:04:47.771Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T17:04:48.814Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:05:43.698Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T17:05:44.380Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:05:50.391Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T17:05:51.113Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:07:22.611Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T17:07:24.577Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:11:06.211Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T17:11:07.184Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:29:07.058Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T17:29:09.389Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:29:23.427Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:29:27.743Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:29:32.184Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T17:29:33.218Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:44:34.894Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T17:44:36.535Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:47:32.292Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T17:47:35.425Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:47:46.517Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T17:47:50.496Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:48:39.884Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T17:48:44.179Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:49:32.186Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T17:49:37.793Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:49:45.449Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T17:49:47.248Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:50:13.767Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T17:50:16.244Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:50:27.033Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T17:50:38.551Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:50:56.490Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T17:50:57.583Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:52:29.350Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T17:52:32.201Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:52:41.119Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T17:52:42.061Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:52:52.361Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T17:52:53.807Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:53:03.164Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T17:53:05.473Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:53:15.972Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T17:53:16.815Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:53:27.779Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T17:53:29.885Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:53:37.170Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T17:53:38.195Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:53:46.939Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T17:53:47.999Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:53:57.785Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T17:54:03.722Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:54:12.558Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T17:54:13.701Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:54:22.390Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T17:54:27.447Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:54:37.117Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T17:54:39.226Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:54:50.220Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T17:54:51.534Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:55:00.806Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T17:55:04.605Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:55:11.244Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T17:55:12.090Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-06-29T17:55:22.379Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-06-29T17:55:26.294Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-05T09:41:20.966Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-05T09:41:21.871Z"}
+{"level":"info","message":"Server running on port 5050","service":"user-service","timestamp":"2026-07-05T10:42:41.622Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-05T10:42:42.854Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-05T10:56:52.745Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-05T10:56:53.706Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-05T11:02:06.716Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-05T11:02:07.567Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-05T11:02:15.293Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-05T11:02:15.913Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-05T11:06:44.918Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-05T11:06:45.753Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-05T11:07:08.459Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-05T11:07:09.101Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-05T11:09:34.091Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-05T11:09:35.208Z"}
+{"level":"error","message":"Server returned unexpected status code - 403","service":"user-service","timestamp":"2026-07-05T11:09:58.500Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-05T11:19:43.384Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-05T11:19:43.974Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-05T11:19:44.481Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-05T11:19:45.325Z"}
+{"level":"error","message":"Server returned unexpected status code - 403","service":"user-service","timestamp":"2026-07-05T11:20:20.197Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-05T11:23:03.664Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-05T11:23:04.323Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-05T11:23:04.937Z"}
+{"file":"uploads\\card3.jpeg-1783250585046.jpeg","level":"info","message":"Uploading image","service":"user-service","timestamp":"2026-07-05T11:23:05.374Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-05T11:23:05.506Z"}
+{"http_code":403,"level":"error","message":"Server returned unexpected status code - 403","service":"user-service","timestamp":"2026-07-05T11:23:06.367Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-05T11:26:07.911Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-05T11:26:08.593Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-05T11:26:09.511Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-05T11:26:09.676Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-05T11:26:26.374Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-05T11:26:27.016Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-05T11:26:27.647Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-05T11:26:28.170Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-06T07:48:43.537Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-06T07:48:44.750Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-06T07:48:45.433Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-06T07:48:45.824Z"}
+{"file":"uploads\\card3.jpeg-1783324217535.jpeg","level":"info","message":"Uploading image","service":"user-service","timestamp":"2026-07-06T07:50:17.945Z"}
+{"level":"info","message":"Cloudinary Upload Success","public_id":"movie-booking/users/qjvx2lqqittvv9ddut5z","service":"user-service","timestamp":"2026-07-06T07:50:19.399Z","url":"https://res.cloudinary.com/diqvprukh/image/upload/v1783324218/movie-booking/users/qjvx2lqqittvv9ddut5z.jpg"}
+{"level":"info","message":"OTP sent to adi123@yopmail.com","service":"user-service","timestamp":"2026-07-06T07:50:23.636Z"}
+{"email":"adi123@yopmail.com","level":"info","message":"User Registered","service":"user-service","timestamp":"2026-07-06T07:50:23.728Z"}
+{"level":"error","message":"Cannot destructure property 'email' of 'req.body' as it is undefined.","service":"user-service","timestamp":"2026-07-06T07:54:34.848Z"}
+{"level":"error","message":"Cannot destructure property 'email' of 'req.body' as it is undefined.","service":"user-service","timestamp":"2026-07-06T07:55:01.070Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-06T08:00:44.528Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-06T08:00:45.299Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-06T08:00:45.922Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-06T08:00:46.384Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-06T08:01:26.960Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-06T08:01:27.407Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-06T08:01:27.932Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-06T08:01:28.519Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-06T08:02:33.859Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-06T08:02:34.275Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-06T08:02:34.830Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-06T08:02:35.379Z"}
+{"level":"error","message":"Cannot destructure property 'email' of 'req.body' as it is undefined.","service":"user-service","timestamp":"2026-07-06T08:03:03.290Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-06T08:04:38.150Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-06T08:04:39.781Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-06T08:04:40.456Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-06T08:04:41.430Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-06T08:07:10.357Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-06T08:07:11.111Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-06T08:07:11.970Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-06T08:07:12.602Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-06T08:07:20.427Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-06T08:07:20.894Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-06T08:07:21.449Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-06T08:07:22.199Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T10:06:50.598Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T10:06:51.719Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T10:06:52.439Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T10:06:53.118Z"}
+{"file":"uploads\\card3.jpeg-1783591795423.jpeg","level":"info","message":"Uploading image","service":"user-service","timestamp":"2026-07-09T10:09:55.923Z"}
+{"level":"info","message":"Cloudinary Upload Success","public_id":"movie-booking/users/dshselefx7d4lopdpwom","service":"user-service","timestamp":"2026-07-09T10:09:59.210Z","url":"https://res.cloudinary.com/diqvprukh/image/upload/v1783591798/movie-booking/users/dshselefx7d4lopdpwom.jpg"}
+{"level":"info","message":"OTP sent to aditi123@yopmail.com","service":"user-service","timestamp":"2026-07-09T10:10:04.287Z"}
+{"email":"aditi123@yopmail.com","level":"info","message":"User Registered","service":"user-service","timestamp":"2026-07-09T10:10:04.293Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T10:17:07.351Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T10:17:08.310Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T10:17:08.945Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T10:17:09.713Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T10:28:47.521Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T10:28:48.508Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T10:28:49.264Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T10:28:50.180Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T10:30:32.419Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T10:30:32.916Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T10:30:33.579Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T10:30:33.986Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T10:32:52.766Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T10:32:53.707Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T10:32:54.323Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T10:32:56.921Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T10:33:21.223Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T10:33:21.664Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T10:33:22.509Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T10:33:23.058Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T10:36:56.725Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T10:36:57.690Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T10:36:58.335Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T10:36:59.504Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T10:37:15.710Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T10:37:16.454Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T10:37:17.037Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T10:37:18.917Z"}
+{"level":"info","message":"OTP sent aditi123@yopmail.com","service":"user-service","timestamp":"2026-07-09T10:41:55.532Z"}
+{"level":"info","message":"OTP Resent : aditi123@yopmail.com","service":"user-service","timestamp":"2026-07-09T10:41:55.536Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T10:50:04.258Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T10:50:05.164Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T10:50:05.821Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T10:50:06.275Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T10:52:21.682Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T10:52:22.325Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T10:52:22.936Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T10:52:23.941Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T10:53:03.006Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T10:53:03.601Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T10:53:04.320Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T10:53:05.001Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T10:55:40.571Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T10:55:41.330Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T10:55:41.971Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T10:55:42.688Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T10:58:03.326Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T10:58:04.132Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T10:58:04.744Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T10:58:05.756Z"}
+{"level":"error","message":"secretOrPrivateKey must have a value","service":"user-service","timestamp":"2026-07-09T11:21:08.780Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T11:22:42.349Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T11:22:43.187Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T11:22:43.877Z"}
+{"level":"error","message":"secretOrPrivateKey must have a value","service":"user-service","timestamp":"2026-07-09T11:22:44.257Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T11:22:44.822Z"}
+{"level":"error","message":"secretOrPrivateKey must have a value","service":"user-service","timestamp":"2026-07-09T11:22:46.788Z"}
+{"level":"error","message":"secretOrPrivateKey must have a value","service":"user-service","timestamp":"2026-07-09T11:25:02.820Z"}
+{"level":"error","message":"secretOrPrivateKey must have a value","service":"user-service","timestamp":"2026-07-09T11:25:05.377Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T11:47:25.399Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T11:47:26.942Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T11:47:27.649Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T11:47:28.345Z"}
+{"level":"error","message":"getaddrinfo ENOTFOUND ac-ayzf18s-shard-00-02.lgpjrhe.mongodb.net","service":"user-service","timestamp":"2026-07-09T12:07:41.159Z"}
+{"email":"aditi123@yopmail.com","level":"info","message":"User Login","service":"user-service","timestamp":"2026-07-09T12:10:50.237Z"}
+{"file":"uploads\\card3.jpeg-1783599077428.jpeg","level":"info","message":"Uploading image","service":"user-service","timestamp":"2026-07-09T12:11:17.696Z"}
+{"level":"info","message":"Cloudinary Upload Success","public_id":"movie-booking/users/vqdfh0qsklm9rx5iegid","service":"user-service","timestamp":"2026-07-09T12:11:19.823Z","url":"https://res.cloudinary.com/diqvprukh/image/upload/v1783599079/movie-booking/users/vqdfh0qsklm9rx5iegid.jpg"}
+{"level":"info","message":"OTP sent abc123@yopmail.com","service":"user-service","timestamp":"2026-07-09T12:11:24.002Z"}
+{"email":"abc123@yopmail.com","level":"info","message":"User Registered","service":"user-service","timestamp":"2026-07-09T12:11:24.004Z"}
+{"email":"abc123@yopmail.com","level":"info","message":"User Login","service":"user-service","timestamp":"2026-07-09T12:12:27.441Z"}
+{"level":"error","message":"Expected property name or '}' in JSON at position 7 (line 2 column 5)","service":"user-service","timestamp":"2026-07-09T12:16:07.100Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T12:19:13.190Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T12:19:13.918Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T12:19:14.649Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T12:19:15.606Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T12:21:42.603Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T12:21:43.226Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T12:21:44.018Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T12:21:44.316Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T12:26:52.350Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T12:26:52.953Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T12:26:53.687Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T12:26:55.418Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T12:29:36.419Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T12:29:37.205Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T12:29:37.830Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T12:29:39.074Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T12:29:53.032Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T12:29:53.533Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T12:29:54.138Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T12:29:54.916Z"}
+{"level":"error","message":"Cannot destructure property 'email' of 'req.body' as it is undefined.","service":"user-service","timestamp":"2026-07-09T12:40:05.563Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T12:41:48.859Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T12:41:49.436Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T12:41:49.981Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T12:41:50.559Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T12:50:27.680Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T12:50:28.646Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T12:50:29.263Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T12:50:29.735Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T12:50:47.356Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T12:50:48.018Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T12:50:48.569Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T12:50:49.123Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T12:50:58.329Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T12:50:58.803Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T12:50:59.449Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T12:51:00.449Z"}
+{"email":"abc123@yopmail.com","level":"info","message":"FORGOT BODY:","service":"user-service","timestamp":"2026-07-09T12:51:08.229Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T12:54:29.318Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T12:54:29.920Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T12:54:30.480Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T12:54:31.093Z"}
+{"level":"info","message":"Reset email sent abc123@yopmail.com","service":"user-service","timestamp":"2026-07-09T12:54:36.119Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T13:03:34.229Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T13:03:35.245Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T13:03:35.843Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T13:03:36.340Z"}
+{"level":"info","message":"Reset email sent abc123@yopmail.com","service":"user-service","timestamp":"2026-07-09T13:04:02.938Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T13:06:10.310Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T13:06:10.997Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T13:06:11.629Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T13:06:12.900Z"}
+{"level":"info","message":"Reset email sent abc123@yopmail.com","service":"user-service","timestamp":"2026-07-09T13:06:33.991Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T13:41:26.832Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T13:41:27.440Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T13:41:28.015Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T13:41:28.574Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T13:41:54.155Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T13:41:54.570Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T13:41:55.184Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T13:41:55.613Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T13:45:18.813Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T13:45:19.352Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T13:45:19.935Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T13:45:20.462Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T13:47:27.698Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T13:47:28.161Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T13:47:28.701Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T13:47:29.467Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T13:52:23.742Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T13:52:24.317Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T13:52:25.184Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T13:52:25.626Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T14:05:08.144Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T14:05:08.568Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T14:05:09.758Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T14:05:11.224Z"}
+{"level":"info","message":"Old image deleted : movie-booking/users/vqdfh0qsklm9rx5iegid","service":"user-service","timestamp":"2026-07-09T14:18:27.018Z"}
+{"level":"info","message":"New image uploaded : movie-booking/users/zfxqww7r06w7fjyp8yhj","service":"user-service","timestamp":"2026-07-09T14:18:28.252Z"}
+{"level":"info","message":"Profile Updated : abc123@yopmail.com","service":"user-service","timestamp":"2026-07-09T14:18:28.747Z"}
+{"level":"error","message":"Cast to ObjectId failed for value \"aditi123@yopmail.com\" (type string) at path \"_id\" for model \"user\"","service":"user-service","timestamp":"2026-07-09T14:19:58.111Z"}
+{"level":"info","message":"User Blocked : aditi123@yopmail.com","service":"user-service","timestamp":"2026-07-09T14:27:22.777Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T14:28:21.380Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T14:28:22.170Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T14:28:23.219Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T14:28:23.311Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T14:38:01.277Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T14:38:01.786Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T14:38:02.692Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T14:38:03.126Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T14:39:54.991Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T14:39:55.470Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T14:39:56.616Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T14:40:04.134Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T14:40:04.503Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T14:40:05.600Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T14:40:07.538Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T14:40:47.098Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T14:40:47.679Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T14:40:51.490Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T14:40:51.860Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T14:40:52.940Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T14:40:54.545Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T14:51:27.778Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T14:51:28.429Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T14:51:31.923Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T14:51:32.326Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T14:51:33.091Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T14:51:33.760Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T14:51:39.284Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T14:51:39.675Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T14:51:41.002Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T14:51:41.243Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T14:51:46.457Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T14:51:46.896Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T14:51:47.961Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T14:51:48.165Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T14:51:52.735Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T14:51:53.158Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T14:51:54.354Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T14:51:54.375Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T14:51:57.907Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T14:51:58.404Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T14:52:04.134Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T14:52:04.538Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T14:52:09.297Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T14:52:09.694Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T14:52:10.767Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T14:52:14.601Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T14:52:15.042Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T14:52:16.108Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T14:52:20.999Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T14:52:21.362Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T14:52:22.657Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T14:52:22.698Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T14:52:26.673Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T14:52:27.095Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T14:52:28.205Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T14:52:29.305Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T14:52:32.696Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T14:52:33.169Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T14:52:34.243Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T14:52:37.584Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T14:52:37.969Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T14:52:39.026Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T14:52:43.261Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T14:52:43.647Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T14:52:44.736Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-09T14:52:48.908Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-09T14:52:49.290Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-09T14:52:50.408Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-09T14:52:50.626Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T10:22:58.594Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T10:22:59.372Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T10:23:00.049Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T10:23:00.797Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T10:25:58.778Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T10:25:59.533Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T10:26:00.117Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T10:26:00.635Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T10:26:56.525Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T10:26:57.430Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T10:26:58.066Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T10:26:58.244Z"}
+{"level":"error","message":"No default engine was specified and no extension was provided.","service":"user-service","timestamp":"2026-07-22T10:28:01.513Z"}
+{"level":"error","message":"No default engine was specified and no extension was provided.","service":"user-service","timestamp":"2026-07-22T10:28:03.007Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T10:33:30.607Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T10:33:31.575Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T10:33:32.134Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T10:33:32.693Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T10:33:54.590Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T10:33:57.442Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T10:35:32.201Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T10:35:32.837Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T10:35:33.917Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T10:35:34.192Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T10:35:59.373Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T10:36:00.186Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T10:36:00.766Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T10:36:01.002Z"}
+{"level":"info","message":"OTP sent admin123@yopmail.com","service":"user-service","timestamp":"2026-07-22T10:36:46.556Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T10:42:41.750Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T10:42:42.783Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T10:42:43.588Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T10:42:43.836Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T10:46:37.888Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T10:46:38.502Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T10:46:39.336Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T10:46:39.360Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T10:47:14.153Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T10:47:14.689Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T10:47:15.269Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T10:47:16.406Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T10:48:00.219Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T10:48:00.888Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T10:48:01.714Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T10:48:02.321Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T10:48:11.473Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T10:48:12.120Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T10:48:12.684Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T10:48:13.273Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T10:48:40.466Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T10:48:41.319Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T10:48:41.958Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T10:48:42.189Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T10:48:59.323Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T10:48:59.826Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T10:49:00.422Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T10:49:00.654Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T10:50:31.171Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T10:50:31.829Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T10:50:32.987Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T10:50:33.546Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T10:54:42.727Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T10:54:43.415Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T10:54:44.037Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T10:54:44.786Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T10:55:07.186Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T10:55:07.857Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T10:55:08.436Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T10:55:08.960Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T10:55:24.066Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T10:55:24.703Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T10:55:25.289Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T10:55:26.062Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T10:55:49.628Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T10:55:50.213Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T10:55:50.797Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T10:55:51.604Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T10:56:30.469Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T10:56:31.219Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T10:56:31.773Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T10:56:32.076Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T10:56:44.782Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T10:56:45.322Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T10:56:46.155Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T10:56:46.170Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T10:57:03.269Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T10:57:04.341Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T10:57:13.301Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T10:57:13.824Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T10:57:14.468Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T10:57:15.222Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T10:58:07.036Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T10:58:08.210Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T10:58:17.258Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T10:58:17.935Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T10:58:18.498Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T10:58:18.894Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T10:59:06.301Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T10:59:06.821Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T10:59:07.395Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T10:59:07.678Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T11:00:25.101Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T11:00:25.739Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T11:00:26.308Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T11:00:26.827Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T11:06:10.529Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T11:06:11.290Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T11:06:12.005Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T11:06:12.126Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T11:06:34.219Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T11:06:34.758Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T11:06:35.350Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T11:06:35.606Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T11:07:14.257Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T11:07:14.903Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T11:07:16.239Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T11:07:16.552Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T11:07:44.054Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T11:07:44.554Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T11:07:45.206Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T11:07:45.773Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T11:08:24.276Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T11:08:24.901Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T11:08:25.651Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T11:08:25.805Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T11:08:40.472Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T11:08:41.193Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T11:08:41.785Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T11:08:42.252Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T11:08:46.096Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T11:08:46.627Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T11:08:47.211Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T11:08:47.458Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T11:09:02.642Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T11:09:03.213Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T11:09:03.751Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T11:09:04.041Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T11:11:30.670Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T11:11:31.325Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T11:11:32.186Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T11:11:32.723Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T11:14:21.028Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T11:14:21.653Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T11:14:22.363Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T11:14:22.565Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T11:18:38.563Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T11:18:39.256Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T11:18:40.032Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T11:18:40.060Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T11:18:48.528Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T11:18:49.044Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T11:18:49.611Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T11:18:49.863Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T11:21:26.857Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T11:21:27.452Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T11:21:28.039Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T11:21:28.300Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T11:21:35.449Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T11:21:36.028Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T11:21:36.608Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T11:21:36.824Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T11:21:42.916Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T11:21:43.443Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T11:21:43.986Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T11:21:44.830Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T11:21:53.752Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T11:21:54.342Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T11:21:54.911Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T11:21:55.167Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T11:22:05.012Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T11:22:05.756Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T11:22:06.535Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T11:22:07.158Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T11:22:10.655Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T11:22:11.162Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T11:22:11.950Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T11:22:12.958Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T11:22:32.829Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T11:22:33.363Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T11:22:33.941Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T11:22:34.778Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T11:22:43.331Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T11:22:43.882Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T11:22:44.475Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T11:22:44.738Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T11:22:50.295Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T11:22:50.799Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T11:22:51.378Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T11:22:51.711Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T11:25:39.150Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T11:25:39.761Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T11:25:40.516Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T11:25:40.555Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T11:26:06.879Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T11:26:07.487Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T11:26:08.060Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T11:26:08.329Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T11:26:22.176Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T11:26:22.797Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T11:26:23.603Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T11:26:24.289Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T11:26:40.745Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T11:26:41.275Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T11:26:42.112Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T11:26:42.407Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T11:26:58.261Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T11:26:58.823Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T11:26:59.383Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T11:27:00.089Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T11:27:47.393Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T11:27:48.026Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T11:27:48.774Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T11:27:48.848Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T11:30:49.391Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T11:30:49.930Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T11:30:51.042Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T11:30:51.080Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T11:45:00.114Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T11:45:00.829Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T11:45:01.586Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T11:45:01.682Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T11:57:01.571Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T11:57:02.325Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T11:57:03.297Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T11:57:03.757Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T11:57:46.707Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T11:57:47.482Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T11:57:48.073Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T11:57:48.582Z"}
+{"level":"error","message":"Failed to lookup view \"admin/dashboard\" in views directory \"C:\\node js\\nodeapp\\tasks\\Product with category\\views\"","service":"user-service","timestamp":"2026-07-22T12:03:09.580Z"}
+{"level":"error","message":"Failed to lookup view \"admin/dashboard\" in views directory \"C:\\node js\\nodeapp\\tasks\\Product with category\\views\"","service":"user-service","timestamp":"2026-07-22T12:07:20.518Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T12:12:18.745Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T12:12:19.531Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T12:12:20.163Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T12:12:20.658Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T12:19:17.056Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T12:19:17.805Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T12:19:18.452Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T12:19:18.603Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T12:25:26.742Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T12:25:27.524Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T12:25:28.101Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T12:25:28.373Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T12:26:12.446Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T12:26:13.003Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T12:26:13.540Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T12:26:14.073Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T12:29:06.629Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T12:29:07.352Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T12:29:07.877Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T12:29:08.182Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T12:29:23.018Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T12:29:23.847Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T12:29:24.350Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T12:29:24.655Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T12:29:35.723Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T12:29:36.258Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T12:29:36.775Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T12:29:37.045Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T12:31:58.587Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T12:31:59.336Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T12:32:00.254Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T12:32:00.867Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T12:32:19.924Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T12:32:20.580Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T12:32:21.091Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T12:32:21.476Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T12:33:10.577Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T12:33:11.126Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T12:33:11.662Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T12:33:11.948Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T12:34:33.508Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T12:34:34.386Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T12:34:35.069Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T12:34:35.827Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T12:36:45.198Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T12:36:45.930Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T12:36:46.509Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T12:36:47.020Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T12:42:06.499Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T12:42:07.384Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T12:42:07.928Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T12:42:08.349Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T12:42:22.629Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T12:42:23.293Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T12:42:23.897Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T12:42:24.693Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T13:06:28.470Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T13:06:29.010Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T13:06:29.879Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T13:06:30.560Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T13:07:16.413Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T13:07:17.107Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T13:07:17.600Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T13:07:18.795Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T13:07:33.012Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T13:07:33.703Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T13:07:34.318Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T13:07:34.911Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T13:09:17.925Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T13:09:18.590Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T13:09:19.250Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T13:09:19.760Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T13:12:18.960Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T13:12:19.741Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T13:12:20.297Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T13:12:20.841Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T13:12:37.547Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T13:12:38.127Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T13:12:38.729Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T13:12:39.474Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T13:14:14.729Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T13:14:15.265Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T13:14:15.864Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T13:14:16.104Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T13:15:06.955Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T13:15:07.646Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T13:15:08.259Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T13:15:08.736Z"}
+{"level":"error","message":"Failed to lookup view \"category/add\" in views directory \"C:\\node js\\nodeapp\\tasks\\Product with category\\viwes\"","service":"user-service","timestamp":"2026-07-22T13:15:36.440Z"}
+{"level":"error","message":"Failed to lookup view \"category/add\" in views directory \"C:\\node js\\nodeapp\\tasks\\Product with category\\viwes\"","service":"user-service","timestamp":"2026-07-22T13:15:40.287Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T13:17:30.347Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T13:17:31.483Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T13:17:32.006Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T13:17:32.803Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T13:23:41.561Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T13:23:42.187Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T13:23:42.717Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T13:23:43.467Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T13:24:23.613Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T13:24:24.505Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T13:24:25.354Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T13:24:25.584Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T15:56:24.859Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T15:56:25.986Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T15:56:26.610Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T15:56:27.730Z"}
+{"level":"info","message":"OTP sent user123@yopmail.com","service":"user-service","timestamp":"2026-07-22T16:07:34.628Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T16:16:14.270Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T16:16:15.286Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T16:16:15.876Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T16:16:16.376Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T16:16:58.019Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T16:16:58.645Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T16:16:59.212Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T16:17:00.137Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T16:17:36.821Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T16:17:37.469Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T16:17:38.331Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T16:17:38.872Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T16:17:43.557Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T16:17:44.097Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T16:17:44.605Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T16:17:44.974Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T16:20:21.101Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T16:20:21.635Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T16:20:22.227Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T16:20:23.181Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T16:25:04.515Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T16:25:05.537Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T16:25:08.927Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T16:25:08.951Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T16:29:47.904Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T16:29:48.499Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T16:29:49.031Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T16:29:49.821Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T16:36:19.625Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T16:36:20.597Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T16:36:21.701Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T16:36:23.215Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T16:36:39.837Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T16:36:40.594Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T16:36:41.120Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T16:36:41.661Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T16:41:04.002Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T16:41:04.691Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T16:41:05.360Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T16:41:05.559Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T16:41:31.764Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T16:41:32.451Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T16:41:32.982Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T16:41:33.291Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T16:42:29.121Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T16:42:29.855Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T16:42:30.471Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T16:42:30.619Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T16:44:03.475Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T16:44:04.126Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T16:44:04.736Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T16:44:05.216Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T16:46:27.728Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T16:46:28.321Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T16:46:29.366Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T16:46:29.398Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T16:49:20.494Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T16:49:21.056Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T16:49:21.708Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T16:49:21.894Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T16:52:47.484Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T16:52:48.143Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T16:52:48.946Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T16:52:48.967Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T16:54:55.954Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T16:54:56.652Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T16:54:57.221Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T16:54:57.483Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T16:55:40.174Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T16:55:40.858Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T16:55:41.332Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T16:55:41.746Z"}
+{"level":"error","message":"C:\\node js\\nodeapp\\tasks\\Product with category\\viwes\\user\\orders.ejs:45\n    43| <ul>\r\n    44| \r\n >> 45| <% order.products.forEach(item=>{ %>\r\n    46| \r\n    47| <li>\r\n    48| \r\n\nCannot read properties of undefined (reading 'forEach')","service":"user-service","timestamp":"2026-07-22T16:56:06.771Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T16:57:36.053Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T16:57:36.837Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T16:57:37.462Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T16:57:39.533Z"}
+{"level":"error","message":"C:\\node js\\nodeapp\\tasks\\Product with category\\viwes\\user\\orders.ejs:45\n    43| <ul>\r\n    44| \r\n >> 45| <% order.products.forEach(item=>{ %>\r\n    46| \r\n    47| <li>\r\n    48| \r\n\nCannot read properties of undefined (reading 'forEach')","service":"user-service","timestamp":"2026-07-22T16:58:08.483Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T17:03:03.647Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T17:03:04.283Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T17:03:04.867Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T17:03:05.099Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T17:03:27.056Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T17:03:27.883Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T17:03:28.491Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T17:03:28.688Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T17:07:16.412Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T17:07:17.136Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T17:07:17.846Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T17:07:18.244Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T17:12:57.254Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T17:12:57.815Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T17:12:58.728Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T17:12:58.834Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T17:14:10.462Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T17:14:11.116Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T17:14:11.617Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T17:14:11.996Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T17:19:17.616Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T17:19:18.515Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T17:19:19.073Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T17:19:19.312Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T17:19:34.907Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T17:19:35.802Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T17:19:36.329Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T17:19:36.703Z"}
+{"level":"info","message":"OTP sent abc123@yopmail.com","service":"user-service","timestamp":"2026-07-22T17:26:47.551Z"}
+{"level":"error","message":"C:\\node js\\nodeapp\\tasks\\Product with category\\viwes\\user\\changepassword.ejs:1\n >> 1| <%- include(\"../partials/navbar\") %>\r\n    2| \r\n    3| <div class=\"container\">\r\n    4| \r\n\nC:\\node js\\nodeapp\\tasks\\Product with category\\viwes\\partials\\navbar.ejs:44\n    42| <ul class=\"navbar-nav ms-auto\">\r\n    43| \r\n >> 44| <% if(!user){ %>\r\n    45| \r\n    46| <li class=\"nav-item\">\r\n    47| \r\n\nuser is not defined","service":"user-service","timestamp":"2026-07-22T17:28:34.366Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T17:35:30.960Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T17:35:31.882Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T17:35:32.402Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T17:35:33.007Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T17:37:50.518Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T17:37:51.392Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T17:37:51.882Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T17:37:52.218Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T17:39:26.681Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T17:39:27.435Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T17:39:27.991Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T17:39:28.288Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T17:41:12.906Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T17:41:13.600Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T17:41:14.115Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T17:41:14.379Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T17:42:22.531Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T17:42:23.688Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T17:42:24.337Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T17:42:24.508Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T17:44:21.403Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T17:44:22.212Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T17:44:22.717Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T17:44:23.010Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T17:44:29.849Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T17:44:30.632Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T17:44:31.393Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T17:44:31.436Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T17:44:35.411Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T17:44:36.014Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T17:44:36.557Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T17:44:36.850Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T17:45:12.144Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T17:45:12.712Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T17:45:13.229Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T17:45:13.535Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T17:45:26.601Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T17:45:27.401Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T17:45:27.931Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T17:45:28.162Z"}
+{"api_key":"169494479345951","cloud_name":"diqvprukh","level":"info","message":"Cloudinary config loaded successfully","service":"user-service","timestamp":"2026-07-22T17:45:33.589Z"}
+{"level":"info","message":"Server running on port 5000","service":"user-service","timestamp":"2026-07-22T17:45:34.137Z"}
+{"level":"info","message":"MongoDB Connected","service":"user-service","timestamp":"2026-07-22T17:45:34.649Z"}
+{"level":"info","message":"Cloudinary Connected","service":"user-service","status":"ok","timestamp":"2026-07-22T17:45:34.980Z"}

@@ -1,0 +1,24 @@
+{"level":"error","message":"Server returned unexpected status code - 403","service":"user-service","timestamp":"2026-07-05T11:09:58.500Z"}
+{"level":"error","message":"Server returned unexpected status code - 403","service":"user-service","timestamp":"2026-07-05T11:20:20.197Z"}
+{"http_code":403,"level":"error","message":"Server returned unexpected status code - 403","service":"user-service","timestamp":"2026-07-05T11:23:06.367Z"}
+{"level":"error","message":"Cannot destructure property 'email' of 'req.body' as it is undefined.","service":"user-service","timestamp":"2026-07-06T07:54:34.848Z"}
+{"level":"error","message":"Cannot destructure property 'email' of 'req.body' as it is undefined.","service":"user-service","timestamp":"2026-07-06T07:55:01.070Z"}
+{"level":"error","message":"Cannot destructure property 'email' of 'req.body' as it is undefined.","service":"user-service","timestamp":"2026-07-06T08:03:03.290Z"}
+{"level":"error","message":"secretOrPrivateKey must have a value","service":"user-service","timestamp":"2026-07-09T11:21:08.780Z"}
+{"level":"error","message":"secretOrPrivateKey must have a value","service":"user-service","timestamp":"2026-07-09T11:22:44.257Z"}
+{"level":"error","message":"secretOrPrivateKey must have a value","service":"user-service","timestamp":"2026-07-09T11:22:46.788Z"}
+{"level":"error","message":"secretOrPrivateKey must have a value","service":"user-service","timestamp":"2026-07-09T11:25:02.820Z"}
+{"level":"error","message":"secretOrPrivateKey must have a value","service":"user-service","timestamp":"2026-07-09T11:25:05.377Z"}
+{"level":"error","message":"getaddrinfo ENOTFOUND ac-ayzf18s-shard-00-02.lgpjrhe.mongodb.net","service":"user-service","timestamp":"2026-07-09T12:07:41.159Z"}
+{"level":"error","message":"Expected property name or '}' in JSON at position 7 (line 2 column 5)","service":"user-service","timestamp":"2026-07-09T12:16:07.100Z"}
+{"level":"error","message":"Cannot destructure property 'email' of 'req.body' as it is undefined.","service":"user-service","timestamp":"2026-07-09T12:40:05.563Z"}
+{"level":"error","message":"Cast to ObjectId failed for value \"aditi123@yopmail.com\" (type string) at path \"_id\" for model \"user\"","service":"user-service","timestamp":"2026-07-09T14:19:58.111Z"}
+{"level":"error","message":"No default engine was specified and no extension was provided.","service":"user-service","timestamp":"2026-07-22T10:28:01.513Z"}
+{"level":"error","message":"No default engine was specified and no extension was provided.","service":"user-service","timestamp":"2026-07-22T10:28:03.007Z"}
+{"level":"error","message":"Failed to lookup view \"admin/dashboard\" in views directory \"C:\\node js\\nodeapp\\tasks\\Product with category\\views\"","service":"user-service","timestamp":"2026-07-22T12:03:09.580Z"}
+{"level":"error","message":"Failed to lookup view \"admin/dashboard\" in views directory \"C:\\node js\\nodeapp\\tasks\\Product with category\\views\"","service":"user-service","timestamp":"2026-07-22T12:07:20.518Z"}
+{"level":"error","message":"Failed to lookup view \"category/add\" in views directory \"C:\\node js\\nodeapp\\tasks\\Product with category\\viwes\"","service":"user-service","timestamp":"2026-07-22T13:15:36.440Z"}
+{"level":"error","message":"Failed to lookup view \"category/add\" in views directory \"C:\\node js\\nodeapp\\tasks\\Product with category\\viwes\"","service":"user-service","timestamp":"2026-07-22T13:15:40.287Z"}
+{"level":"error","message":"C:\\node js\\nodeapp\\tasks\\Product with category\\viwes\\user\\orders.ejs:45\n    43| <ul>\r\n    44| \r\n >> 45| <% order.products.forEach(item=>{ %>\r\n    46| \r\n    47| <li>\r\n    48| \r\n\nCannot read properties of undefined (reading 'forEach')","service":"user-service","timestamp":"2026-07-22T16:56:06.771Z"}
+{"level":"error","message":"C:\\node js\\nodeapp\\tasks\\Product with category\\viwes\\user\\orders.ejs:45\n    43| <ul>\r\n    44| \r\n >> 45| <% order.products.forEach(item=>{ %>\r\n    46| \r\n    47| <li>\r\n    48| \r\n\nCannot read properties of undefined (reading 'forEach')","service":"user-service","timestamp":"2026-07-22T16:58:08.483Z"}
+{"level":"error","message":"C:\\node js\\nodeapp\\tasks\\Product with category\\viwes\\user\\changepassword.ejs:1\n >> 1| <%- include(\"../partials/navbar\") %>\r\n    2| \r\n    3| <div class=\"container\">\r\n    4| \r\n\nC:\\node js\\nodeapp\\tasks\\Product with category\\viwes\\partials\\navbar.ejs:44\n    42| <ul class=\"navbar-nav ms-auto\">\r\n    43| \r\n >> 44| <% if(!user){ %>\r\n    45| \r\n    46| <li class=\"nav-item\">\r\n    47| \r\n\nuser is not defined","service":"user-service","timestamp":"2026-07-22T17:28:34.366Z"}

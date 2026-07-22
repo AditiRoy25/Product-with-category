@@ -1,0 +1,55 @@
+<%- include("../../partials/navbar") %>
+<%- include("../partials/admin-sidebar") %>
+
+<h2>Category Details</h2>
+
+<div>
+
+<h3>
+Category Name :
+<%= category.name %>
+</h3>
+
+</div>
+
+<br>
+
+<div>
+
+<img
+src="/uploads/<%= category.image %>"
+width="120">
+</div>
+
+<br>
+
+<div>
+
+Status :
+
+<%= category.status
+? "Active"
+: "Inactive" %>
+
+</div>
+
+<br>
+
+<div>
+
+Created At :
+
+<%= category.createdAt.toDateString() %>
+
+</div>
+
+<br>
+
+<a
+href="/admin/category/edit/<%= category._id %>">
+
+Edit Category
+
+</a>
+
+<%- include("../../partials/footer") %>

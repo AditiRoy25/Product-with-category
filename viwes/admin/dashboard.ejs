@@ -1,0 +1,55 @@
+<%- include("../partials/navbar") %>
+
+<div class="d-flex">
+
+<%- include("../partials/admin-sidebar") %>
+
+<div
+class="container"
+style="
+margin-left:260px;
+padding-top:20px;">
+
+<h2>Admin Dashboard</h2>
+
+<div class="row">
+
+<div class="col-md-3">
+
+<div class="card">
+
+<div class="card-body">
+
+<h5>Categories</h5>
+
+<h3><%= totalCategories || 0 %></h3>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card">
+
+<div class="card-body">
+
+<h5>Products</h5>
+
+<h3><%= totalProducts || 0 %></h3>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<%- include("../partials/footer") %>

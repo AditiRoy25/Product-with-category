@@ -1,0 +1,116 @@
+<%- include("../partials/navbar") %>
+<%- include("../partials/user-sidebar") %>
+
+<div
+class="container"
+style="
+margin-left:270px;
+padding-top:20px;">
+
+<h2>
+
+My Orders
+
+</h2>
+
+<% if(orders.length === 0){ %>
+
+<div class="alert alert-warning">
+
+No Orders Found
+
+</div>
+
+<% } %>
+
+<% orders.forEach(order=>{ %>
+
+<div class="card mb-3 shadow">
+
+<div class="card-header bg-dark text-white">
+
+Order ID:
+<%= order._id %>
+
+</div>
+
+<div class="card-body">
+
+<p>
+
+Status:
+<b>
+<%= order.status %>
+</b>
+
+</p>
+
+<p>
+
+Total:
+<b>
+
+₹ <%= order.totalAmount %>
+
+</b>
+
+</p>
+
+<table
+class="table table-bordered">
+
+<tr>
+
+<th>Product</th>
+
+<th>Price</th>
+
+<th>Qty</th>
+
+<th>Subtotal</th>
+
+</tr>
+
+<% order.products.forEach(item=>{ %>
+
+<tr>
+
+<td>
+
+<%= item.productName %>
+
+</td>
+
+<td>
+
+₹ <%= item.price %>
+
+</td>
+
+<td>
+
+<%= item.quantity %>
+
+</td>
+
+<td>
+
+₹ <%= item.price * item.quantity %>
+
+</td>
+
+</tr>
+
+<% }) %>
+
+</table>
+
+</div>
+
+</div>
+
+<% }) %>
+
+</div>
+
+<%- include("../partials/footer") %>
